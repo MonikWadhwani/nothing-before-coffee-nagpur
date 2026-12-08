@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An independent student website concept for Nothing Before Coffee in Nagpur. Explore coffee favourites and find local outlets.">
+  <meta name="theme-color" content="#1a0e09">
+  <title>Nothing Before Coffee — Nagpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="pageTop" aria-hidden="true"></div>
+  <div class="announcement-bar">
+    <span>AN INDEPENDENT STUDENT WEBSITE CONCEPT</span>
+    <span class="announcement-center">✳ &nbsp; COFFEE • CONVERSATIONS • NAGPUR &nbsp; ✳</span>
+    <a href="#locations">FIND YOUR NEAREST CUP ↗</a>
+  </div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#pageTop" aria-label="Nothing Before Coffee home">
+      <span class="wordmark-main">NOTHING<br>BEFORE COFFEE<span class="registered">®</span></span>
+      <span class="wordmark-sub">NAGPUR / INDIA</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#pageTop" class="nav-active">HOME</a>
+      <a href="#menu">THE MENU</a>
+      <a href="#story">OUR STORY</a>
+      <a href="#locations">FIND US</a>
+    </nav>
+    <a class="header-cta" href="#locations">VISIT AN OUTLET <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-photo-bg" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="hero-location"><span class="location-dot"></span> NOW BREWING IN NAGPUR</p>
+        <p class="hero-overline">FOR THE FIRST SIP. AND THE NEXT.</p>
+        <h1 id="heroTitle">Nothing<br>before <em>coffee.</em></h1>
+        <p class="hero-description">A little pause in the rush. A strong first sip. A chilled Shrappe when the day calls for it. Find your coffee kind of moment.</p>
+        <div class="hero-actions">
+          <a class="button button-cream" href="#menu">EXPLORE THE MENU <span>↘</span></a>
+          <a class="button button-ghost" href="#locations">FIND A CAFÉ <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-scribble">coffee first<br>everything else later</span><span class="note-heart">♡</span></div>
+      </div>
+      <div class="hero-side-stamp" aria-hidden="true"><span>BREWED FOR</span><strong>GOOD<br>MOODS</strong><span>AND LONG TALKS</span></div>
+      <div class="hero-bottom-meta"><span>01 / THE DAILY RITUAL</span><span>ESPRESSO · ICED COFFEE · SHRAPPE</span><span>21°08′N / 79°05′E</span></div>
+      <div class="hero-beans beans-a" aria-hidden="true">✳</div>
+      <div class="hero-beans beans-b" aria-hidden="true">◖</div>
+    </section>
+
+    <div class="coffee-ticker" aria-label="Coffee phrases">
+      <div class="ticker-track">
+        <span>GOOD COFFEE, GOOD COMPANY</span><b>✳</b><span>ONE MORE SIP</span><b>✳</b><span>SHRAPPE WEATHER</span><b>✳</b><span>BREW YOUR OWN MOOD</span><b>✳</b><span>GOOD COFFEE, GOOD COMPANY</span><b>✳</b><span>ONE MORE SIP</span><b>✳</b><span>SHRAPPE WEATHER</span><b>✳</b><span>BREW YOUR OWN MOOD</span><b>✳</b>
+      </div>
+    </div>
+
+    <section class="coffee-values" aria-label="Coffee highlights">
+      <div class="value-item"><span class="value-icon">♨</span><div><strong>HOT BREWS</strong><small>Slow sips, bold starts</small></div></div>
+      <div class="value-item"><span class="value-icon">◉</span><div><strong>ICED COFFEE</strong><small>Cool, creamy, over ice</small></div></div>
+      <div class="value-item"><span class="value-icon">☕</span><div><strong>SHRAPPE</strong><small>Blended coffee favourites</small></div></div>
+      <div class="value-item"><span class="value-icon">♡</span><div><strong>GOOD COMPANY</strong><small>Make a moment of it</small></div></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="menu-paper-grain" aria-hidden="true"></div>
+      <div class="section-head">
+        <div><p class="section-index">01 / THE GOOD STUFF</p><p class="handwritten">A little something for every mood.</p><h2>Meet your next<br><em>coffee crush.</em></h2></div>
+        <p class="section-intro">From straight-up espresso to a dessert-like Shrappe, this is a little tour of the drinks listed around the Nagpur outlets. Menu availability can change, so check the live listing before ordering.</p>
+      </div>
+      <div class="menu-toolbar">
+        <div class="filter-list" role="group" aria-label="Filter menu items">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">ALL SIPS</button>
+          <button class="filter-btn" type="button" data-filter="hot" aria-pressed="false">HOT COFFEE</button>
+          <button class="filter-btn" type="button" data-filter="iced" aria-pressed="false">ICED COFFEE</button>
+          <button class="filter-btn" type="button" data-filter="shrappe" aria-pressed="false">SHRAPPE</button>
+        </div>
+        <span class="menu-total" id="menuCount">06 / MENU PICKS</span>
+      </div>
+
+      <div class="menu-grid" id="menuGrid" aria-live="polite">
+        <article class="drink-card" data-category="hot">
+          <div class="drink-image"><img src="assets/cappuccino.jpg" alt="Cappuccino with latte art in a ceramic cup"><span class="drink-badge">HOT & CLASSIC</span><span class="drink-no">01</span><span class="image-spark">✳</span></div>
+          <div class="drink-info"><div><p class="drink-category">THE COMFORT CUP</p><h3>Cappuccino</h3><p class="drink-description">Velvety milk, espresso and a little latte-art moment.</p></div><span class="drink-arrow">↗</span></div>
+        </article>
+        <article class="drink-card" data-category="iced">
+          <div class="drink-image"><img src="assets/iced-latte.jpg" alt="Iced latte with milk and espresso swirling over ice"><span class="drink-badge">CHILLED FAVOURITE</span><span class="drink-no">02</span></div>
+          <div class="drink-info"><div><p class="drink-category">COLD & SMOOTH</p><h3>Iced Latte</h3><p class="drink-description">A clean espresso-and-milk combination, served cold.</p></div><span class="drink-arrow">↗</span></div>
+        </article>
+        <article class="drink-card drink-card-dark" data-category="shrappe">
+          <div class="drink-image"><img src="assets/mocha-shrappe.jpg" alt="Chocolate Shrappe with cream and coffee"><span class="drink-badge">DESSERT ENERGY</span><span class="drink-no">03</span></div>
+          <div class="drink-info"><div><p class="drink-category">THE CHOCO MOOD</p><h3>Brownie Shrappe</h3><p class="drink-description">Coffee blended with an indulgent brownie-style finish.</p></div><span class="drink-arrow">↗</span></div>
+        </article>
+        <article class="drink-card" data-category="shrappe">
+          <div class="drink-image"><img src="assets/brownie-shrappe.jpg" alt="Creamy chocolate Shrappe topped with whipped cream"><span class="drink-badge">CARAMEL CLOUD</span><span class="drink-no">04</span></div>
+          <div class="drink-info"><div><p class="drink-category">SWEET & CREAMY</p><h3>Caramel Shrappe</h3><p class="drink-description">A chilled, creamy coffee treat with caramel notes.</p></div><span class="drink-arrow">↗</span></div>
+        </article>
+        <article class="drink-card" data-category="iced">
+          <div class="drink-image"><img src="assets/iced-coffee.jpg" alt="Tall glass of iced coffee with rich espresso and ice"><span class="drink-badge">OVER ICE</span><span class="drink-no">05</span></div>
+          <div class="drink-info"><div><p class="drink-category">NO-FUSS REFRESHER</p><h3>Iced Americano</h3><p class="drink-description">Espresso, chilled water and ice. Crisp and direct.</p></div><span class="drink-arrow">↗</span></div>
+        </article>
+        <article class="drink-card drink-card-dark" data-category="shrappe">
+          <div class="drink-image"><img src="assets/choco-shrappe.jpg" alt="Chocolate and coffee Shrappe in a tall glass"><span class="drink-badge">THE NUTTY ONE</span><span class="drink-no">06</span></div>
+          <div class="drink-info"><div><p class="drink-category">A CREAMY CLASSIC</p><h3>Hazelnut Shrappe</h3><p class="drink-description">A cold blend of coffee, milk, ice cream and hazelnut.</p></div><span class="drink-arrow">↗</span></div>
+        </article>
+      </div>
+      <div class="menu-footer-line"><p>MENU INSPIRATION FROM PUBLIC NAGPUR LISTINGS <span>·</span> PHOTOGRAPHY IS ILLUSTRATIVE</p><a href="https://www.swiggy.com/city/nagpur/nbc-nothing-before-coffee-dharampeth-rest693368" target="_blank" rel="noopener">CHECK A LIVE MENU ↗</a></div>
+      <div class="coffee-doodle doodle-cup" aria-hidden="true">☕</div>
+      <div class="coffee-doodle doodle-beans" aria-hidden="true">◖　◖　◖</div>
+    </section>
+
+    <section class="shrappe-feature">
+      <div class="shrappe-image"><img src="assets/brownie-shrappe.jpg" alt="A rich chocolate Shrappe topped with cream and chocolate drizzle"><span class="shrappe-photo-caption">A LITTLE EXTRA<br>NEVER HURT.</span></div>
+      <div class="shrappe-copy"><p class="section-index">02 / SIGNATURE SHRAPPE MOOD</p><p class="handwritten">Cold, creamy, completely you.</p><h2>Shrappe<br><em>weather.</em></h2><p>Chocolate, caramel, hazelnut or brownie — the Shrappe section is made for days when regular coffee just won't do. Pick your flavour and check the outlet's current menu.</p><a class="button button-cream" href="https://www.swiggy.com/city/nagpur/nbc-nothing-before-coffee-dharampeth-rest693368" target="_blank" rel="noopener">EXPLORE SHRAPPE OPTIONS <span>↗</span></a></div>
+      <div class="shrappe-stamp" aria-hidden="true"><span>BLENDED</span><strong>GOOD<br>MOOD</strong><span>ALL DAY</span></div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-visual">
+        <div class="story-photo-main"><img src="assets/coffee-hero-triptych.jpg" alt="Coffee being poured, iced latte and chocolate frappe"><span class="story-photo-label">THE ART OF THE EVERYDAY CUP</span></div>
+        <div class="story-polaroid"><img src="assets/espresso-pour.jpg" alt="Espresso extraction into a cup"><span>THE FIRST POUR / 2017</span></div>
+        <span class="story-coffee-ring" aria-hidden="true"></span>
+      </div>
+      <div class="story-copy">
+        <p class="section-index">03 / A LITTLE BRAND STORY</p><p class="handwritten">Four friends. Endless conversations.</p><h2>Good things<br>start with a<br><em>coffee idea.</em></h2>
+        <p>Nothing Before Coffee began in Jaipur in 2017 with four friends and a simple question: why should great coffee be either too expensive or too ordinary? The brand grew around a simple promise — quality coffee that feels approachable, part of everyday rituals and conversations.</p>
+        <a class="text-link" href="https://nothingbeforecoffee.com/pages/our-story" target="_blank" rel="noopener">READ THE BRAND'S STORY <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="coffee-mood" id="mood">
+      <div class="mood-texture" aria-hidden="true"></div>
+      <div class="mood-topline"><span>04 / THE COFFEE MOOD BOARD</span><span>YOUR CUP, YOUR CALL</span></div>
+      <div class="mood-layout">
+        <div class="mood-heading"><p class="handwritten">Tell us how the day is going.</p><h2>What's your<br><em>coffee mood?</em></h2><p>Some days need a strong start. Some need a sweet pause. Pick a mood and find a cup to match.</p><div class="mood-bean-art" aria-hidden="true">◖ &nbsp; ◖ &nbsp; ◖</div></div>
+        <div class="mood-card">
+          <div class="mood-card-top"><span>THE DAILY PICKER</span><span>✳ 01</span></div>
+          <label for="moodSelect">TODAY I FEEL...</label>
+          <select id="moodSelect">
+            <option value="focus">Ready to focus</option>
+            <option value="sweet">In the mood for a treat</option>
+            <option value="cool">Keeping it cool</option>
+            <option value="bold">Need a bold start</option>
+          </select>
+          <button class="mood-button" id="moodButton" type="button">FIND MY CUP <span>↗</span></button>
+          <div class="mood-result" id="moodResult" aria-live="polite"><span>YOUR COFFEE MATCH</span><strong>ICED LATTE</strong><p>A cool classic for a clear head.</p></div>
+          <div class="mood-card-bean" aria-hidden="true">☕</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="locations-section" id="locations">
+      <div class="location-heading-row"><div><p class="section-index">05 / NAGPUR, WE'RE HERE</p><p class="handwritten">Your next coffee stop is closer than you think.</p><h2>Find your<br><em>NBC corner.</em></h2></div><div class="location-postmark"><span>THE</span><strong>NAGPUR<br>COFFEE<br>CLUB</strong><span>✳ INDIA ✳</span></div></div>
+      <div class="location-grid">
+        <article class="location-card">
+          <div class="location-card-photo"><img src="assets/cappuccino.jpg" alt="Warm cappuccino on a café table"><span>OUTLET 01 / BAJAJ NAGAR</span></div>
+          <div class="location-card-content"><p class="location-overline">ABHINAV SANKUL</p><h3>Bajaj Nagar</h3><p>Abhinav Sankul Building, Plot No. 8, Abhyankar Nagar Road, Bajaj Nagar, Nagpur, Maharashtra 440010.</p><div class="location-actions"><a href="https://www.google.com/maps/search/?api=1&query=Nothing+Before+Coffee+Abhinav+Sankul+Bajaj+Nagar+Nagpur" target="_blank" rel="noopener">GET DIRECTIONS ↗</a></div></div>
+        </article>
+        <article class="location-card">
+          <div class="location-card-photo"><img src="assets/iced-latte.jpg" alt="Iced coffee on a wooden café table"><span>OUTLET 02 / ZENDA CHOWK</span></div>
+          <div class="location-card-content"><p class="location-overline">GOREPETH / DHARAMPETH</p><h3>Zenda Chowk</h3><p>House No. 827, opposite Joshi Samosa, Gorepeth, Zenda Chowk, Nagpur, Maharashtra 440010.</p><div class="location-actions"><a href="https://www.google.com/maps/search/?api=1&query=Nothing+Before+Coffee+House+827+Zenda+Chowk+Gorepeth+Nagpur" target="_blank" rel="noopener">GET DIRECTIONS ↗</a></div></div>
+        </article>
+      </div>
+      <p class="location-footnote">BRANCH DETAILS ARE BASED ON PUBLIC LISTINGS. CONFIRM CURRENT HOURS, CONTACT DETAILS AND AVAILABILITY BEFORE VISITING.</p>
+    </section>
+
+    <section class="closing-banner">
+      <div class="closing-background" aria-hidden="true"></div>
+      <div class="closing-content"><p class="handwritten">Make a little time for yourself.</p><h2>Nothing before<br><em>that first sip.</em></h2><a class="button button-cream" href="#locations">FIND YOUR COFFEE STOP <span>↗</span></a></div>
+      <div class="closing-beans" aria-hidden="true">◖　◖　◖　◖</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main"><a class="footer-wordmark" href="#pageTop">NOTHING<br>BEFORE COFFEE<span>®</span></a><p>Good coffee. Better conversations.<br>See you around Nagpur.</p><a class="footer-top" href="#pageTop">BACK TO THE TOP ↑</a></div>
+    <div class="footer-bottom"><span>INDEPENDENT STUDENT WEBSITE PROJECT</span><span>BUILT WITH HTML · CSS · JAVASCRIPT</span><span>© 2026 / NAGPUR</span></div>
+    <p class="student-credit">Website concept &amp; development by <strong>Monik Wadhwani</strong> · BBA-DBE, IIM Bangalore</p>
+    <p class="project-disclaimer">This is an independent student website concept, not the official corporate website or ordering platform of Nothing Before Coffee. Menu items are based on publicly available Nagpur listings; drink photographs are illustrative. Confirm current menu, prices, outlet timings and services directly with the business.</p>
+  </footer>
+</body>
+</html>
